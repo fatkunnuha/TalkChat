@@ -1,0 +1,6 @@
+{
+  "name": "TalkFlow",
+  "description": "Modern, elegant client-side chat app inspired by WhatsApp, with robust local persistence and an interactive AI chat preview using standard Gemini APIs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
